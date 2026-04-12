@@ -1,0 +1,12 @@
+{
+  "name": "lost-found-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "node scripts/dev-runner.mjs",
+    "dev:backend": "python backend/manage.py runserver 127.0.0.1:8000",
+    "dev:frontend": "npm --prefix frontend run dev"
+  }
+}
