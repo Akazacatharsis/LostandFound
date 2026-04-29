@@ -7,6 +7,8 @@ export default defineConfig({
     host: "127.0.0.1",
     port: 5173,
     strictPort: true,
+    allowedHosts: ["louisiana-roberts-attraction-cleaners.trycloudflare.com"],
+
 
     headers: {
       "X-Frame-Options": "DENY",
